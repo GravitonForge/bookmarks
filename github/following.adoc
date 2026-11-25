@@ -48,6 +48,7 @@
 * https://github.com/jackaudio
 * https://github.com/Ardour
 * https://github.com/godaddy
+* https://github.com/nginx
 * https://github.com/ansible
 * https://github.com/gem5
 * https://github.com/python
@@ -152,6 +153,7 @@
 * https://github.com/ossrs
 * https://github.com/ImageMagick
 * https://github.com/libvirt
+* https://github.com/caddyserver
 * https://github.com/LibrePCB
 * https://github.com/libjpeg-turbo
 * https://github.com/unicode-org

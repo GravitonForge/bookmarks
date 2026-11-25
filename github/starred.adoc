@@ -26,6 +26,8 @@
 * https://github.com/nushell/nushell
 * https://github.com/shader-slang/slang
 * https://github.com/Kitware/CMake
+* https://github.com/nginx/nginx
+* https://github.com/caddyserver/caddy
 * https://github.com/apache/mesos
 * https://github.com/KDE/kdevelop
 * https://github.com/gpac/gpac
