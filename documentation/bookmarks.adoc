@@ -7,7 +7,7 @@
 * https://learn.adacore.com/
 * https://algol68-lang.org/
 * https://isocpp.org/
-* https://ocaml.org/docs
+* https://go.dev/doc/
 * https://sourceware.org/glibc/manual/latest/html_node/index.html
 * https://gcc.gnu.org/onlinedocs/
 * https://www.sourceware.org/gdb/documentation/

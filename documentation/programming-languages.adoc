@@ -18,8 +18,8 @@
 
 === Statically Compiled - Garbage Collected
 
-* https://ocaml.org/
 * https://go.dev/
+* https://ocaml.org/
 * https://crystal-lang.org/
 
 == Dynamically Compiled Bytecode Interpreter
