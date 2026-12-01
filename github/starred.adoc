@@ -18,9 +18,10 @@
 * https://github.com/odin-lang/Odin
 * https://github.com/golang/go
 * https://github.com/go-delve/delve
+* https://github.com/julelang/jule
+* https://github.com/crystal-lang/crystal
 * https://github.com/ocaml/ocaml
 * https://github.com/ocaml/ocaml-lsp
-* https://github.com/crystal-lang/crystal
 * https://github.com/dart-lang/sdk
 * https://github.com/fish-shell/fish-shell
 * https://github.com/nushell/nushell
@@ -147,8 +148,6 @@
 * https://github.com/fltk/fltk
 * https://github.com/ARM-software/arm-trusted-firmware
 * https://github.com/intel/media-driver
-* https://github.com/NVIDIA/nvapi
-* https://github.com/NVIDIA/open-gpu-kernel-modules
 * https://github.com/emacs-mirror/emacs
 * https://github.com/FirebirdSQL/firebird
 * https://github.com/sqlite/sqlite
@@ -255,7 +254,6 @@
 * https://github.com/ImageMagick/ImageMagick
 * https://github.com/FFmpeg/FFmpeg
 * https://github.com/libusb/libusb
-* https://github.com/KhronosGroup/Vulkan-Profiles
 * https://github.com/KhronosGroup/SPIRV-Reflect
 * https://github.com/KhronosGroup/SPIRV-Cross
 * https://github.com/KhronosGroup/Vulkan-ExtensionLayer

@@ -58,7 +58,6 @@
 * https://github.com/KhronosGroup
 * https://github.com/dart-lang
 * https://github.com/ovh
-* https://github.com/NVIDIA
 * https://github.com/RT-Thread
 * https://github.com/GNOME
 * https://github.com/fish-shell
@@ -247,6 +246,7 @@
 * https://github.com/PackageKit
 * https://github.com/ydb-platform
 * https://github.com/openocd-org
+* https://github.com/julelang
 * https://github.com/util-linux
 * https://github.com/deuxfleurs-org
 * https://github.com/restatedev

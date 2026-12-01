@@ -6,6 +6,7 @@
 * https://fortran-lang.org/
 * https://freepascal.org/
 * https://ada-lang.io/ - Arenas
+* https://www.freebasic.net/
 * https://algol68-lang.org/
 * https://isocpp.org/
 
@@ -16,11 +17,12 @@
 * https://ziglang.org/
 * https://odin-lang.org/
 
-=== Statically Compiled - Garbage Collected
+== Statically Compiled - Garbage Collected
 
 * https://go.dev/
-* https://ocaml.org/
+* https://jule.dev/
 * https://crystal-lang.org/
+* https://ocaml.org/
 
 == Dynamically Compiled Bytecode Interpreter
 
@@ -28,9 +30,14 @@
 
 == Interpreted
 
-* https://www.tcl-lang.org/
 * https://www.lua.org/
 * https://www.ruby-lang.org/
 * https://www.perl.org/
 * https://www.python.org/
+
+== Interpreted - Command Shell
+
+* https://www.tcl-lang.org/
+* https://fishshell.com/
+* https://www.nushell.sh/
 
