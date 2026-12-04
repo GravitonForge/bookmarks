@@ -3,6 +3,7 @@
 * https://www.c-language.org/
 * https://fortran-lang.org/learn/
 * https://wiki.freepascal.org/
+* https://www.modula2.org/reference/index.php
 * https://ada-lang.io/docs/arm/
 * https://learn.adacore.com/
 * https://algol68-lang.org/
@@ -40,6 +41,7 @@
 * https://www.fossil-scm.org/home/doc/trunk/www/permutedindex.html
 * https://openstax.org/subjects
 * https://www.allaboutcircuits.com/textbook/
+* https://llvm.org/docs/tutorial/
 * https://docs.riscv.org/reference/home/index.html
 * https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
 * https://www.amd.com/en/developer/browse-by-resource-type/documentation.html

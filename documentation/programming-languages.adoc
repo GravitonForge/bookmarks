@@ -5,6 +5,7 @@
 * https://www.c-language.org/
 * https://fortran-lang.org/
 * https://freepascal.org/
+* https://www.modula2.org/
 * https://ada-lang.io/ - Arenas
 * https://www.freebasic.net/
 * https://algol68-lang.org/
