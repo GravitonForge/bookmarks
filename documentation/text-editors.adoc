@@ -1,9 +1,11 @@
 = Text Editors
 
+* https://helix-editor.com/
 * https://micro-editor.github.io/
 * http://kakoune.org/
 * https://www.geany.org/
 * https://kate-editor.org/
+* https://invent.kde.org/kdevelop/kdevelop
 * https://neovim.io/
 * https://www.vim.org/
 * https://www.gnu.org/software/emacs/
