@@ -23,10 +23,7 @@
 * https://go.dev/
 * https://jule.dev/
 * https://crystal-lang.org/
-
-== Dynamically Compiled Bytecode Interpreter
-
-* https://dart.dev/
+* https://ocaml.org/
 
 == Interpreted
 

@@ -56,11 +56,11 @@
 * https://github.com/darktable-org
 * https://github.com/OpenVPN
 * https://github.com/KhronosGroup
-* https://github.com/dart-lang
 * https://github.com/ovh
 * https://github.com/RT-Thread
 * https://github.com/GNOME
 * https://github.com/fish-shell
+* https://github.com/ocaml
 * https://github.com/Debian
 * https://github.com/openbabel
 * https://github.com/NLnetLabs
