@@ -2,7 +2,7 @@
 
 * Process Scheduler
 * Package Manager
-* Issue Tracker
+* Kanban Board - Project Management
 * Database
 * Spreadsheet Editor
 
