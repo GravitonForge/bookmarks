@@ -42,7 +42,7 @@
 * Application Security
 * Fraud Prevention
 
-=== References
+== References
 
 * https://openalternative.co/
 * https://opensourcealternative.to/
