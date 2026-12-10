@@ -2,7 +2,11 @@
 
 * Process Scheduler
 * Package Manager
-* Kanban Board - Project Management
 * Database
-* Spreadsheet Editor
+* Spread-Sheet Database Client
+* Secret Management
+* Role-Based Access Control
+* Accounting
+* Finance
+* Kanban Board - Project Management
 
