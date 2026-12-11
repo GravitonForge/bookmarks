@@ -5,9 +5,8 @@
 * Package Manager: Executables/Archives
 * Database: Document/Time-Series
 * File System: Virtual/Object Storage
-* Spread-Sheet Editor: Database Client
 * Secret Management
 * Identity-Role Access Control
-* Accounting
-* Kanban Board: Project Management
+* Spread-Sheet Editor: Database Client
+* Kanban Board: Project Management+Calendar
 
