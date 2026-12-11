@@ -1,12 +1,13 @@
 = Core Projects
 
-* Process Scheduler
-* Package Manager
-* Database
+* Process Scheduler: Commands+HTTP+SSH
+* Package Manager: Executables/Archives
+* Database: Document/Time-Series
+* File System: Virtual/Object Storage
 * Spread-Sheet Database Client
 * Secret Management
 * Role-Based Access Control
 * Accounting
 * Finance
-* Kanban Board - Project Management
+* Kanban Board: Project Management
 
