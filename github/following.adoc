@@ -36,7 +36,6 @@
 * https://github.com/fpc
 * https://github.com/gitlabhq
 * https://github.com/geany
-* https://github.com/saltstack
 * https://github.com/MidnightCommander
 * https://github.com/OpenChemistry
 * https://github.com/gnuradio
@@ -49,7 +48,6 @@
 * https://github.com/Ardour
 * https://github.com/godaddy
 * https://github.com/nginx
-* https://github.com/ansible
 * https://github.com/gem5
 * https://github.com/python
 * https://github.com/redis
@@ -103,6 +101,7 @@
 * https://github.com/jemalloc
 * https://github.com/influxdata
 * https://github.com/Infomaniak
+* https://github.com/LibreOffice
 * https://github.com/wolfSSL
 * https://github.com/FirebirdSQL
 * https://github.com/pjsip
@@ -275,6 +274,7 @@
 * https://github.com/flexprice
 * https://github.com/libriscv
 * https://github.com/arm
+* https://github.com/X11Libre
 * https://github.com/pigweed-project
 * https://github.com/smol-machines
 * https://github.com/edgcpp
