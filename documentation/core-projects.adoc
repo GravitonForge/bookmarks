@@ -9,4 +9,5 @@
 * Identity-Role Access Control
 * Spread-Sheet Editor: Database Client
 * Kanban Board: Project Management+Calendar
+* Payment Processing: HTTP
 
