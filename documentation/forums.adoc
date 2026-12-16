@@ -2,7 +2,6 @@
 
 * https://www.discourse.org/
 * https://discord.com/
-* https://4chan.org/
 * https://news.ycombinator.com/
 * https://reddit.com/
 
