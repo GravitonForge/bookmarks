@@ -3,11 +3,13 @@
 * Process Scheduler: Commands+HTTP+SSH
 * Machine Orchestrator: Virtual/Metal
 * Package Manager: Executables/Archives
-* Database: Document/Time-Series
+* Database: Key-Value/Document/Time-Series
 * File System: Virtual/Object Storage
 * Secret Management
 * Identity-Role Access Control
-* Spread-Sheet Editor: Database Client
-* Kanban Board: Project Management+Calendar
+* Search Engine
+* Spread-Sheet Editor
+* Kanban Board: Project Management
+* Calendar: Project Management
 * Payment Processing: HTTP
 
