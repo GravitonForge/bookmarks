@@ -2,7 +2,6 @@
 
 * https://www.discourse.org/
 * https://discord.com/
-* https://tildes.net/
 * https://lemmy.ml/
 * https://news.ycombinator.com/
 * https://reddit.com/
