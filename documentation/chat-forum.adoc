@@ -1,0 +1,6 @@
+= Chat and Forum Software
+
+* https://www.discourse.org/
+* https://discord.com/
+* https://slack.com/
+

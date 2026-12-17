@@ -1,7 +1,0 @@
-= Forums, Link Aggregators, and Group Chat
-
-* https://www.discourse.org/
-* https://discord.com/
-* https://lemmy.ml/
-* https://news.ycombinator.com/
-
