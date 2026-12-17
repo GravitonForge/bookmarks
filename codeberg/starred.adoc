@@ -5,4 +5,5 @@
 * https://codeberg.org/ziglang/zig
 * https://codeberg.org/git-pages/git-pages
 * https://codeberg.org/git-pages/git-pages-cli
+* https://codeberg.org/river/river
 

@@ -25,6 +25,7 @@
 * https://github.com/hashicorp
 * https://github.com/wxWidgets
 * https://github.com/freebsd
+* https://github.com/json-c
 * https://github.com/libevent
 * https://github.com/haiku
 * https://github.com/openbsd
@@ -189,6 +190,7 @@
 * https://github.com/linux-mobile-broadband
 * https://github.com/envoyproxy
 * https://github.com/PipeWire
+* https://github.com/swaywm
 * https://github.com/harfbuzz
 * https://github.com/cubefs
 * https://github.com/tock
@@ -206,6 +208,7 @@
 * https://github.com/lfortran
 * https://github.com/AcademySoftwareFoundation
 * https://github.com/etcd-io
+* https://github.com/WayfireWM
 * https://github.com/meilisearch
 * https://github.com/VictoriaMetrics
 * https://github.com/firecracker-microvm
@@ -228,6 +231,8 @@
 * https://github.com/rivet-dev
 * https://github.com/FrameworkComputer
 * https://github.com/cli
+* https://github.com/ultrajson
+* https://github.com/simdjson
 * https://github.com/dosbox-staging
 * https://github.com/carbon-language
 * https://github.com/baresip
@@ -245,8 +250,10 @@
 * https://github.com/PackageKit
 * https://github.com/ydb-platform
 * https://github.com/openocd-org
+* https://github.com/riverwm
 * https://github.com/julelang
 * https://github.com/util-linux
+* https://github.com/labwc
 * https://github.com/deuxfleurs-org
 * https://github.com/restatedev
 * https://github.com/open-feature
@@ -256,6 +263,7 @@
 * https://github.com/dragonflydb
 * https://github.com/flipt-io
 * https://github.com/opencost
+* https://github.com/hyprwm
 * https://github.com/tukaani-project
 * https://github.com/asterinas
 * https://github.com/libressl
@@ -277,5 +285,7 @@
 * https://github.com/X11Libre
 * https://github.com/pigweed-project
 * https://github.com/smol-machines
+* https://github.com/niri-wm
+* https://github.com/mangowm
 * https://github.com/edgcpp
 

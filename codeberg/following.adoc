@@ -5,4 +5,5 @@
 * https://codeberg.org/forgejo-contrib
 * https://codeberg.org/ziglang
 * https://codeberg.org/git-pages
+* https://codeberg.org/river
 
