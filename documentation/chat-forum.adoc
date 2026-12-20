@@ -3,4 +3,6 @@
 * https://www.discourse.org/
 * https://discord.com/
 * https://slack.com/
+* https://telegram.org/
+* https://signal.org/
 
