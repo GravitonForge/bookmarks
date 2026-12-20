@@ -12,6 +12,7 @@
 * https://github.com/postgres
 * https://github.com/ruby
 * https://github.com/freebasic
+* https://github.com/krystal
 * https://github.com/DragonFlyBSD
 * https://github.com/tianocore
 * https://github.com/arduino
@@ -47,7 +48,6 @@
 * https://github.com/videolan
 * https://github.com/jackaudio
 * https://github.com/Ardour
-* https://github.com/godaddy
 * https://github.com/nginx
 * https://github.com/gem5
 * https://github.com/python
