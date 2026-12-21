@@ -8,8 +8,8 @@
 * Secret Management
 * Identity-Role Access Control
 * Search Engine
-* Spread-Sheet Editor
+* Payment Processing: HTTP
+* Table Editor: Database Client
 * Kanban Board: Project Management
 * Calendar: Project Management
-* Payment Processing: HTTP
 
