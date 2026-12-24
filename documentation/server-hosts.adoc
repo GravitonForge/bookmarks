@@ -1,0 +1,18 @@
+= Server Hosts
+
+* https://www.ovhcloud.com/
+* https://digitalocean.com/
+* https://infomaniak.com/
+* https://www.exoscale.com/
+* https://upcloud.com/
+* https://scaleway.com/
+* https://hetzner.com/
+* https://www.vultr.com/
+* https://www.hostinger.com/
+* https://www.cherryservers.com/
+* https://akamai.com/
+* http://www.ionos.cloud/
+* https://www.mythic-beasts.com/
+* https://www.netcup.com/en
+* https://krystal.io/
+
