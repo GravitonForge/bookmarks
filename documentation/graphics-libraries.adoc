@@ -1,9 +1,10 @@
 = Graphics Libraries
 
-* https://github.com/libsdl-org/SDL
-* https://github.com/glfw/glfw
-* https://github.com/lvgl/lvgl
-* https://github.com/SFML/SFML
-* https://github.com/fltk/fltk
-* https://github.com/wxWidgets/wxWidgets
+* https://libsdl.org/
+* https://lvgl.io/
+* https://www.glfw.org/
+* https://qt-project.org/
+* https://www.sfml-dev.org/
+* https://www.fltk.org/
+* https://www.wxwidgets.org/
 
