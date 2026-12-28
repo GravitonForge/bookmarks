@@ -3,13 +3,13 @@
 * Process Scheduler: Commands+HTTP-JSON+SSH
 * Machine Orchestrator: Virtual/Metal
 * Package Manager: Executables/Archives+HTTP-JSON+SSH
-* Database: Key-Value/Document/Time-Series
-* File System: Virtual/Object Storage
 * Secret Management: Key Management
 * Identity/Role Access Management: Control
-* Search Engine
-* Payment Processing: HTTP-JSON
-* Table Editor: Database Client
 * Kanban Board: Project Management
 * Calendar: Project Management
+* Table Editor
+* Payment Processing: HTTP-JSON
+* Search Engine
+* Database: Key-Value/Document/Time-Series
+* File System: Virtual/Object Storage
 
