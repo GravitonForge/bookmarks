@@ -7,7 +7,7 @@
 * Identity/Role Access Management: Control
 * Kanban Board: Project Management
 * Calendar: Project Management
-* Table Editor
+* Table Editor: Charts+Graphs+Tables
 * Payment Processing: HTTP-JSON
 * Search Engine
 * Database: Key-Value/Document/Time-Series
