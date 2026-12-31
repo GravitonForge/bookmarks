@@ -1,13 +1,13 @@
 = Core Projects
 
 * Process Scheduler: Commands+HTTP-JSON+SSH
-* Machine Orchestrator: Virtual/Metal
 * Package Manager: Executables/Archives+HTTP-JSON+SSH
-* Secret Management: Key Management
-* Identity/Role Access Management: Control
+* Machine Orchestrator: Virtual/Metal
 * Kanban Board: Project Management
 * Calendar: Project Management
 * Table Editor: Charts+Graphs+Tables
+* Secret Management: Key Management
+* Identity/Role Access Management: Control
 * Payment Processing: HTTP-JSON
 * Search Engine
 * Database: Key-Value/Document/Time-Series
