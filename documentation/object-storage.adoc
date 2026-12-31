@@ -1,0 +1,9 @@
+= Object Storage
+
+* https://ceph.io/
+* https://www.storj.io/
+* https://cubefs.io/
+* https://garagehq.deuxfleurs.fr/
+* https://rustfs.com/
+* https://seaweedfs.com/
+

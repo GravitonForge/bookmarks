@@ -6,8 +6,8 @@
 * https://www.modula2.org/reference/index.php
 * https://ada-lang.io/docs/arm/
 * https://learn.adacore.com/
-* https://algol68-lang.org/
 * https://www.freebasic.net/wiki/DocToc
+* https://algol68-lang.org/
 * https://isocpp.org/
 * https://sourceware.org/glibc/manual/latest/html_node/index.html
 * https://gcc.gnu.org/onlinedocs/

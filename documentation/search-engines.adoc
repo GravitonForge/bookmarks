@@ -1,5 +1,7 @@
 = Search Engines
 
+== Browser
+
 * https://search.brave.com/search?q=%s
 * https://codeberg.org/explore/repos?q=%s&only_show_relevant=true&sort=moststars
 * https://duckduckgo.com/search?q=%s
@@ -11,3 +13,8 @@
 * https://youtube.com/results?search_query=%s
 * https://en.wikipedia.org/wiki/Special:Search?search=%s
 
+== Command Line Service
+
+* https://typesense.org/
+* https://manticoresearch.com/
+* https://www.meilisearch.com/

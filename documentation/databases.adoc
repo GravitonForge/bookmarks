@@ -1,0 +1,33 @@
+= Databases
+
+== Key-Value
+
+* https://redis.io/
+* https://valkey.io/
+* https://dragonflydb.io/
+* https://etcd.io/
+
+== Document
+
+* http://www.mongodb.com/
+* http://scylladb.com/
+
+== Relational: SQL
+
+* https://sqlite.org/
+* https://ydb.tech/
+* https://www.postgresql.org/
+* https://firebirdsql.org/
+
+== Analytical: Columnar
+
+* https://www.duckdb.org/
+* https://clickhouse.com/
+
+== Time-Series: Columnar
+
+* https://prometheus.io/
+* https://victoriametrics.com/
+* https://greptime.com/
+* https://influxdata.com/
+
