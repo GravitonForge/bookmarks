@@ -6,6 +6,3 @@
 * https://hyperswitch.io/
 * https://stripe.com/
 
-== Cost Monitoring
-* http://opencost.io/
-

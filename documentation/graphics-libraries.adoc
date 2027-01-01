@@ -1,10 +1,15 @@
 = Graphics Libraries
 
+== Media Layer
+
 * https://libsdl.org/
-* https://lvgl.io/
 * https://www.glfw.org/
-* https://qt-project.org/
 * https://www.sfml-dev.org/
 * https://www.fltk.org/
+
+== User Interface
+
+* https://lvgl.io/
+* https://qt-project.org/
 * https://www.wxwidgets.org/
 

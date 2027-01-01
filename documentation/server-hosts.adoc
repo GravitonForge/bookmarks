@@ -1,4 +1,4 @@
-= Server Hosts
+= Virtual Private Server Hosts
 
 * https://www.ovhcloud.com/
 * https://digitalocean.com/

@@ -2,14 +2,11 @@
 
 * Process Scheduler: Commands+HTTP-JSON+SSH
 * Package Manager: Executables/Archives+HTTP-JSON+SSH
-* Kanban Board: Project Management
-* Calendar: Project Management
+* Kanban Board: Calendar+Project Management
 * Table Editor: Charts+Graphs+Tables
 * Contact Information Manager
+* Search Engine: Fuzzy/Application Feature
 * Secret Manager: Key Management
 * Identity/Role Access Manager: Control
 * Payment Processing: HTTP-JSON
-* Search Engine
-* Database: Key-Value/Document/Time-Series
-* File System: Virtual/Object Storage
 

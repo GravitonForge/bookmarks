@@ -1,12 +1,17 @@
 = Text Editors
 
+== Terminal
+
 * https://helix-editor.com/
 * https://micro-editor.github.io/
-* https://www.geany.org/
-* https://kate-editor.org/
-* https://invent.kde.org/kdevelop/kdevelop
 * http://kakoune.org/
 * https://neovim.io/
 * https://www.vim.org/
 * https://www.gnu.org/software/emacs/
+
+== Graphical
+
+* https://www.geany.org/
+* https://kate-editor.org/
+* https://invent.kde.org/kdevelop/kdevelop
 

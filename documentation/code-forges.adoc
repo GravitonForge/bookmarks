@@ -1,7 +1,7 @@
 = Source Code Forges
 
+* https://github.com/
+* https://gitlab.com/
 * https://codeberg.org/
 * https://gitea.com/
-* https://gitlab.com/
-* https://github.com/
 
