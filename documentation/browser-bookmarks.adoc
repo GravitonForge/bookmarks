@@ -9,9 +9,7 @@
 * https://www.freebasic.net/wiki/DocToc
 * https://algol68-lang.org/
 * https://isocpp.org/
-* https://sourceware.org/glibc/manual/latest/html_node/index.html
 * https://gcc.gnu.org/onlinedocs/
-* https://www.sourceware.org/gdb/documentation/
 * https://llvm.org/docs/
 * https://clang.llvm.org/docs/index.html
 * https://lld.llvm.org/
@@ -26,9 +24,13 @@
 * https://illumos.org/docs/
 * https://docs.kernel.org/
 * https://pubs.opengroup.org/onlinepubs/9799919799/
-* https://www.gnu.org/software/gnulib/manual/html_node/index.html
 * https://www.gnu.org/software/software.html
 * https://www.freedesktop.org/wiki/Software/
+* https://www.debian.org/
+* https://www.gentoo.org/
+* https://www.archlinux.org/
+* https://voidlinux.org/
+* https://fedoraproject.org/
 * https://wiki.osdev.org/Expanded_Main_Page
 * https://wiki.qemu.org/Documentation
 * https://firecracker-microvm.github.io/
