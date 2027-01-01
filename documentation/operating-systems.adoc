@@ -16,7 +16,7 @@
 * https://riot-os.org/
 * https://rt-thread.github.io/rt-thread/
 
-== Linux Kernerl + Posix + GNU + FreeDeskrop
+== Linux Kernel + Posix + GNU + FreeDeskrop
 
 * https://kernel.org/
 * https://pubs.opengroup.org/onlinepubs/9799919799/

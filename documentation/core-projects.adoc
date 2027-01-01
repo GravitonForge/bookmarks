@@ -2,10 +2,10 @@
 
 * Process Scheduler: Commands+HTTP-JSON+SSH
 * Package Manager: Executables/Archives+HTTP-JSON+SSH
-* Machine Orchestrator: Virtual/Metal
 * Kanban Board: Project Management
 * Calendar: Project Management
 * Table Editor: Charts+Graphs+Tables
+* Contact Information Manager
 * Secret Management: Key Management
 * Identity/Role Access Management: Control
 * Payment Processing: HTTP-JSON
