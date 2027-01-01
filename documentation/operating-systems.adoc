@@ -1,16 +1,33 @@
 = Operating Systems
 
+== BSD Unix
+
 * https://freebsd.org/
-* https://netbsd.org/
 * https://www.openbsd.org/
+* https://netbsd.org/
 * https://www.dragonflybsd.org/
 * https://illumos.org/docs/
-* https://kernel.org/
+
+== Real-Time Operating Systems
+
 * https://zephyrproject.org/
 * https://freertos.org/
 * https://nuttx.apache.org/
 * https://riot-os.org/
 * https://rt-thread.github.io/rt-thread/
+
+== Linux Kernerl + Posix + GNU + FreeDeskrop
+
+* https://kernel.org/
+* https://pubs.opengroup.org/onlinepubs/9799919799/
 * https://www.gnu.org/software/software.html
 * https://www.freedesktop.org/wiki/Software/
+
+== Linux Distributions
+
+* https://www.debian.org/
+* https://www.gentoo.org/
+* https://www.archlinux.org/
+* https://voidlinux.org/
+* https://fedoraproject.org/
 

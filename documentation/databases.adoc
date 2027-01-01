@@ -11,6 +11,8 @@
 
 * http://www.mongodb.com/
 * http://scylladb.com/
+* https://surrealdb.com/
+* https://www.arangodb.com/
 
 == Relational: SQL
 
