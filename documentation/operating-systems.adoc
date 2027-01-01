@@ -1,12 +1,33 @@
 = Operating Systems
 
+== Linux Kernel + Posix + GNU + FreeDeskrop
+
+* https://kernel.org/
+* https://pubs.opengroup.org/onlinepubs/9799919799/
+* https://www.gnu.org/software/software.html
+* https://www.freedesktop.org/wiki/Software/
+
+== Desktop Environments
+
+* https://kde.org/
+* https://gnome.org/
+* https://xfce.org/
+
+== Linux Distributions
+
+* https://www.debian.org/
+* https://www.archlinux.org/
+* https://www.gentoo.org/
+* https://fedoraproject.org/
+* https://voidlinux.org/
+
 == BSD Unix
 
 * https://freebsd.org/
 * https://www.openbsd.org/
 * https://netbsd.org/
 * https://www.dragonflybsd.org/
-* https://illumos.org/docs/
+* https://illumos.org/
 
 == Real-Time Operating Systems
 
@@ -15,19 +36,4 @@
 * https://nuttx.apache.org/
 * https://riot-os.org/
 * https://rt-thread.github.io/rt-thread/
-
-== Linux Kernel + Posix + GNU + FreeDeskrop
-
-* https://kernel.org/
-* https://pubs.opengroup.org/onlinepubs/9799919799/
-* https://www.gnu.org/software/software.html
-* https://www.freedesktop.org/wiki/Software/
-
-== Linux Distributions
-
-* https://www.debian.org/
-* https://www.gentoo.org/
-* https://www.archlinux.org/
-* https://voidlinux.org/
-* https://fedoraproject.org/
 
