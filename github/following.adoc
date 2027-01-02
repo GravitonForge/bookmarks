@@ -21,7 +21,6 @@
 * https://github.com/illumos
 * https://github.com/libgit2
 * https://github.com/openscad
-* https://github.com/Gnucash
 * https://github.com/FreeRDP
 * https://github.com/LibreCAD
 * https://github.com/schrodinger
@@ -171,6 +170,7 @@
 * https://github.com/tree-sitter
 * https://github.com/nih-at
 * https://github.com/intel
+* https://github.com/ArduPilot
 * https://github.com/ostreedev
 * https://github.com/solvespace
 * https://github.com/go-delve

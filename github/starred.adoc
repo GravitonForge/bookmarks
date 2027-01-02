@@ -3,8 +3,8 @@
 * https://github.com/gcc-mirror/gcc
 * https://github.com/llvm/llvm-project
 * https://github.com/edgcpp/compiler
-* https://github.com/netwide-assembler/nasm
 * https://github.com/fortran-lang/stdlib
+* https://github.com/netwide-assembler/nasm
 * https://github.com/flang-compiler/flang
 * https://github.com/lfortran/lfortran
 * https://github.com/fpc/FPCSource
@@ -23,6 +23,9 @@
 * https://github.com/fish-shell/fish-shell
 * https://github.com/nushell/nushell
 * https://github.com/shader-slang/slang
+* https://github.com/ArduPilot/ardupilot
+* https://github.com/KDE/calligra
+* https://github.com/KDE/kmymoney
 * https://github.com/FreeRDP/FreeRDP
 * https://github.com/nmap/nmap
 * https://github.com/go-gitea/gitea
@@ -67,7 +70,6 @@
 * https://github.com/LeelaChessZero/lc0
 * https://github.com/official-stockfish/Stockfish
 * https://github.com/apache/subversion
-* https://github.com/Gnucash/gnucash
 * https://github.com/polkit-org/polkit
 * https://github.com/lz4/lz4
 * https://github.com/KDE/kate
@@ -132,7 +134,6 @@
 * https://github.com/Kitware/VTK
 * https://github.com/gem5/gem5
 * https://github.com/schrodinger/pymol-open-source
-* https://github.com/Kitware/ParaView
 * https://github.com/lammps/lammps
 * https://github.com/OpenChemistry/avogadroapp
 * https://github.com/openbabel/openbabel
@@ -224,7 +225,6 @@
 * https://github.com/coreboot/coreboot
 * https://github.com/openocd-org/openocd
 * https://github.com/libarchive/libarchive
-* https://github.com/KhronosGroup/ANARI-SDK
 * https://github.com/KhronosGroup/OpenXR-SDK
 * https://github.com/KhronosGroup/SPIRV-LLVM-Translator
 * https://github.com/KhronosGroup/KTX-Software
