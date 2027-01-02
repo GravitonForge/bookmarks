@@ -1,6 +1,11 @@
 = Chat and Forum Software
 
+== Forum
+
 * https://www.discourse.org/
+
+== Chat
+
 * https://discord.com/
 * https://telegram.org/
 * https://signal.org/

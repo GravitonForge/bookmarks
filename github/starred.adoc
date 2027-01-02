@@ -23,6 +23,8 @@
 * https://github.com/fish-shell/fish-shell
 * https://github.com/nushell/nushell
 * https://github.com/shader-slang/slang
+* https://github.com/FreeRDP/FreeRDP
+* https://github.com/nmap/nmap
 * https://github.com/go-gitea/gitea
 * https://github.com/qt/qtbase
 * https://github.com/yaml/libyaml

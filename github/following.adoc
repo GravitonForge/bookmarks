@@ -7,6 +7,7 @@
 * https://github.com/mawww
 * https://github.com/gentoo
 * https://github.com/tcltk
+* https://github.com/nmap
 * https://github.com/yaml
 * https://github.com/Kitware
 * https://github.com/qt
@@ -21,6 +22,7 @@
 * https://github.com/libgit2
 * https://github.com/openscad
 * https://github.com/Gnucash
+* https://github.com/FreeRDP
 * https://github.com/LibreCAD
 * https://github.com/schrodinger
 * https://github.com/FFmpeg
